@@ -24,17 +24,16 @@ OrbitControls, and an on-screen HUD reporting the live triangle count from
 
 ## Running the scenes
 
-The scenes resolve three.js via a relative import map
-(`../three/node_modules/three/...`), so serve them from a folder that also
-contains the `three` npm package — or edit the import map to point at a CDN:
+Just double-click any `scenes/sceneN_*.html` — no web server needed. Each
+file resolves three.js r187 via a CDN import map:
 
 ```json
 {"imports":{"three":"https://unpkg.com/three@0.187.0/build/three.module.js",
             "three/addons/":"https://unpkg.com/three@0.187.0/examples/jsm/"}}
 ```
 
-Then `python -m http.server 8765` and open
-`http://localhost:8765/scenes/sceneN_*.html`. Drag = orbit, wheel = zoom.
+(Internet access is required for the first load; the browser caches the
+modules afterwards.) Drag = orbit, wheel = zoom.
 
 ## Headline numbers (from `dgxlogs.txt`)
 
